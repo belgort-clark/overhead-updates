@@ -1,5 +1,8 @@
 # Overhead release history
 
+## 1.5.9 — 2026-12-04
+- Fixed: your desktop widgets could get stuck on the generic preview, the picture you see when choosing a widget, instead of the sky above you, and stay that way for days after Overhead updated itself. The old widget was still running when the update replaced it, and macOS would not start the new one while it was there. Overhead now clears it away the first time it starts after an update and asks for fresh data, so the widgets fill themselves back in. There is nothing to do by hand, and no need to drag the widget off the desktop and back
+
 ## 1.5.8 — 2026-11-17
 - ATC audio now opens in your browser. LiveATC, which carries the feeds almost everyone used here, stopped letting other apps play its streams in November, and every feed inside Overhead had been failing since. Rather than keep a player that cannot play, Sky → Listen to ATC Nearby (⇧⌘U) opens the airport closest to home at liveatc.net, where their own player works. The headphones button has left the toolbar, and Overhead no longer offers to open .pls playlist files. Feeds you had saved are left on disk rather than thrown away, though nothing in the app shows them now
 
