@@ -1,5 +1,8 @@
 # Overhead release history
 
+## 1.5.10 — 2026-12-27
+- Fixed: in full screen the map went soft and washed out, with street and place names too blurred to read, while the aircraft markers above it stayed sharp. Leaving full screen put it right again, which made it easy to doubt you had seen it at all. You had: macOS draws the map through a blurred layer when the window is full screen, and Overhead now steps around it. The map is as sharp in full screen as it is in a window
+
 ## 1.5.9 — 2026-12-04
 - Fixed: your desktop widgets could get stuck on the generic preview, the picture you see when choosing a widget, instead of the sky above you, and stay that way for days after Overhead updated itself. The old widget was still running when the update replaced it, and macOS would not start the new one while it was there. Overhead now clears it away the first time it starts after an update and asks for fresh data, so the widgets fill themselves back in. There is nothing to do by hand, and no need to drag the widget off the desktop and back
 
